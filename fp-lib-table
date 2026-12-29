@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SS14") (type "KiCad") (uri "${KIPRJMOD}/Libaries/SS14") (options "") (descr ""))
+	(lib (name "Ic- 3015AKTR-G1") (type "KiCad") (uri "${KIPRJMOD}/Libaries/ul_AP3015AKTR-G1/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "Inductor-ASPI-0630LR") (type "KiCad") (uri "${KIPRJMOD}/Libaries/ul_ASPI-0630LR-100M-T15/KiCADv6/footprints.pretty") (options "") (descr ""))
+)
